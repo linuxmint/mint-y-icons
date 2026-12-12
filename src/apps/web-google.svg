@@ -2,26 +2,26 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:xlink="http://www.w3.org/1999/xlink"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    inkscape:export-ydpi="90.000000"
    inkscape:export-xdpi="90.000000"
    width="480"
    height="300"
    id="svg11300"
    sodipodi:version="0.32"
-   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
+   inkscape:version="1.4.4 (1:1.4.4+202605061436+dcaf3e7d9e)"
    sodipodi:docname="web-google.svg"
    inkscape:output_extension="org.inkscape.output.svg.inkscape"
    version="1.0"
    style="display:inline;enable-background:new"
-   inkscape:export-filename="/home/sam/moka-next-template.png">
+   inkscape:export-filename="/home/sam/moka-next-template.png"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
   <sodipodi:namedview
      stroke="#ef2929"
      fill="#f57900"
@@ -31,16 +31,16 @@
      borderopacity="0.25490196"
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
-     inkscape:zoom="11.313708"
-     inkscape:cx="427.34546"
-     inkscape:cy="150.5972"
+     inkscape:zoom="0.99999996"
+     inkscape:cx="223.50001"
+     inkscape:cy="122.00001"
      inkscape:current-layer="layer6"
      showgrid="false"
      inkscape:grid-bbox="true"
      inkscape:document-units="px"
      inkscape:showpageshadow="false"
-     inkscape:window-width="1366"
-     inkscape:window-height="703"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
      inkscape:window-x="0"
      inkscape:window-y="0"
      width="400px"
@@ -56,14 +56,16 @@
      inkscape:bbox-nodes="true"
      inkscape:bbox-paths="true"
      inkscape:snap-bbox-edge-midpoints="true"
-     inkscape:snap-bbox-midpoints="true">
+     inkscape:snap-bbox-midpoints="true"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050">
     <inkscape:grid
        spacingy="1"
        spacingx="1"
        id="grid5883"
        type="xygrid"
        enabled="true"
-       visible="true"
+       visible="false"
        empspacing="4"
        snapvisiblegridlinesonly="true"
        dotted="false"
@@ -72,12 +74,13 @@
        empcolor="#203ef3"
        empopacity="0.36470588"
        originx="0"
-       originy="0" />
+       originy="0"
+       units="px" />
     <inkscape:grid
        type="xygrid"
        id="grid11592"
        empspacing="8"
-       visible="true"
+       visible="false"
        enabled="false"
        spacingx="0.5"
        spacingy="0.5"
@@ -88,7 +91,8 @@
        snapvisiblegridlinesonly="true"
        dotted="true"
        originx="0"
-       originy="0" />
+       originy="0"
+       units="px" />
   </sodipodi:namedview>
   <defs
      id="defs3">
@@ -180,6 +184,69 @@
          d="M 0,500 500,500 500,0 0,0 0,500 Z"
          id="path18"
          inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath24">
+      <path
+         d="m 428.80508,147.0625 h -4.70547 v 1.95156 h 2.72578 c -0.11328,0.6375 -0.46484,1.18047 -1.00156,1.54531 -0.45313,0.30704 -1.03828,0.4875 -1.72344,0.4875 -1.3125,0 -2.42656,-0.88203 -2.82891,-2.07343 -0.1039,-0.30703 -0.16093,-0.63516 -0.16093,-0.97344 0,-0.33828 0.057,-0.66641 0.16093,-0.97344 0.10391,-0.30703 7.9e-4,0 7.9e-4,0 0.40156,-1.1914 1.51562,-2.07344 2.82812,-2.07344 0.74297,0 1.40938,0.25625 1.93516,0.75625 v 0.003 l 1.41015,-1.40938 C 426.57852,143.49531 425.44805,143 424.09961,143 c -1.95391,0 -3.64453,1.12109 -4.46719,2.75469 -0.33984,0.67578 -0.53281,1.4375 -0.53281,2.24531 0,0.80781 0.19297,1.56953 0.53281,2.24531 0.82266,1.6336 2.51328,2.75469 4.46719,2.75469 1.34844,0 2.48516,-0.44297 3.3125,-1.20625 h 7.8e-4 c 0.94453,-0.87109 1.4875,-2.15859 1.4875,-3.68047 0,-0.36562 -0.0352,-0.71562 -0.0953,-1.05078 z"
+         fill="none"
+         id="path25"
+         style="display:inline;stroke-width:0.078125;enable-background:new" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath25">
+      <path
+         d="m 434.72711,110.6875 h -6.58766 v 2.73219 h 3.81609 c -0.15859,0.8925 -0.65078,1.65265 -1.40218,2.16343 -0.63438,0.42985 -1.4536,0.68251 -2.41282,0.68251 -1.8375,0 -3.39718,-1.23485 -3.96047,-2.90282 -0.14546,-0.42984 -0.22531,-0.88922 -0.22531,-1.36281 0,-0.47359 0.0798,-0.93297 0.22531,-1.36281 0.14547,-0.42985 10e-4,0 10e-4,0 0.56219,-1.66797 2.12187,-2.90281 3.95937,-2.90281 1.04016,0 1.97313,0.35875 2.70922,1.05875 v 0.004 l 1.97422,-1.97312 C 431.60992,105.69344 430.02726,105 428.13945,105 c -2.73547,0 -5.10234,1.56953 -6.25406,3.85656 -0.47578,0.9461 -0.74594,2.0125 -0.74594,3.14344 0,1.13094 0.27016,2.19734 0.74594,3.14344 1.15172,2.28703 3.51859,3.85656 6.25406,3.85656 1.88781,0 3.47922,-0.62016 4.6375,-1.68875 h 10e-4 c 1.32235,-1.21953 2.0825,-3.02203 2.0825,-5.15266 0,-0.51187 -0.0492,-1.00187 -0.13343,-1.47109 z"
+         fill="none"
+         id="path26"
+         style="display:inline;stroke-width:0.109375;enable-background:new" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath26">
+      <path
+         d="m 441.61016,66.125 h -9.41094 v 3.903125 h 5.45156 c -0.22656,1.275 -0.92968,2.360937 -2.00312,3.090625 -0.90625,0.614062 -2.07656,0.975 -3.44688,0.975 -2.625,0 -4.85312,-1.764062 -5.65781,-4.146875 C 426.33516,69.332813 426.2211,68.676563 426.2211,68 c 0,-0.676563 0.11406,-1.332813 0.32187,-1.946875 0.20781,-0.614062 0.002,0 0.002,0 0.80313,-2.382812 3.03125,-4.146875 5.65625,-4.146875 1.48594,0 2.81875,0.5125 3.87032,1.5125 v 0.0062 l 2.82031,-2.81875 C 437.15703,58.990625 434.89609,58 432.19922,58 c -3.90781,0 -7.28906,2.242187 -8.93437,5.509375 -0.67969,1.351563 -1.06563,2.875 -1.06563,4.490625 0,1.615625 0.38594,3.139062 1.06563,4.490625 C 424.91016,75.757812 428.29141,78 432.19922,78 c 2.69687,0 4.97031,-0.885937 6.625,-2.4125 h 0.002 c 1.88907,-1.742187 2.975,-4.317187 2.975,-7.360938 0,-0.73125 -0.0703,-1.43125 -0.19062,-2.101562 z"
+         fill="none"
+         id="path27"
+         style="display:inline;stroke-width:0.15625;enable-background:new" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath27">
+      <path
+         d="m 323.53219,241.75 h -11.29313 v 4.68375 h 6.54188 c -0.27188,1.53 -1.11563,2.83312 -2.40375,3.70875 -1.0875,0.73687 -2.49188,1.17 -4.13625,1.17 -3.15,0 -5.82375,-2.11688 -6.78938,-4.97625 -0.24937,-0.73688 -0.38625,-1.52438 -0.38625,-2.33625 0,-0.81187 0.13688,-1.59938 0.38625,-2.33625 0.24938,-0.73688 0.002,0 0.002,0 0.96375,-2.85938 3.6375,-4.97625 6.7875,-4.97625 1.78312,0 3.3825,0.615 4.64437,1.815 v 0.007 l 3.38438,-3.3825 c -2.08137,-1.93825 -4.7945,-3.127 -8.03075,-3.127 -4.68937,0 -8.74687,2.69062 -10.72125,6.61125 -0.81562,1.62187 -1.27875,3.45 -1.27875,5.38875 0,1.93875 0.46313,3.76687 1.27875,5.38875 1.97438,3.92062 6.03188,6.61125 10.72125,6.61125 3.23625,0 5.96438,-1.06313 7.95,-2.895 h 0.002 c 2.26687,-2.09063 3.57,-5.18063 3.57,-8.83313 0,-0.8775 -0.0844,-1.7175 -0.22875,-2.52187 z"
+         fill="none"
+         id="path28"
+         style="display:inline;stroke-width:0.1875;enable-background:new" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath30">
+      <path
+         d="m 338.2593,168.4375 h -17.88078 v 7.41594 h 10.35796 c -0.43046,2.4225 -1.7664,4.48578 -3.80593,5.87218 -1.72188,1.16672 -3.94547,1.8525 -6.54907,1.8525 -4.9875,0 -9.22093,-3.35171 -10.74984,-7.87906 -0.39484,-1.16672 -0.61156,-2.41359 -0.61156,-3.69906 0,-1.28547 0.21672,-2.53234 0.61156,-3.69906 0.39484,-1.16672 0.003,0 0.003,0 1.52594,-4.52735 5.75937,-7.87907 10.74687,-7.87907 2.82329,0 5.35563,0.97375 7.3536,2.87375 v 0.0119 l 5.35859,-5.35563 C 329.79836,154.88219 325.50258,153 320.37852,153 c -7.42485,0 -13.84922,4.26016 -16.97532,10.46781 -1.2914,2.56797 -2.02468,5.4625 -2.02468,8.53219 0,3.06969 0.73328,5.96422 2.02468,8.53219 3.1261,6.20765 9.55047,10.46781 16.97532,10.46781 5.12406,0 9.44359,-1.68328 12.5875,-4.58375 h 0.003 c 3.58922,-3.31016 5.6525,-8.20266 5.6525,-13.98578 0,-1.38938 -0.13359,-2.71938 -0.36218,-3.99297 z"
+         fill="none"
+         id="path30"
+         style="display:inline;stroke-width:0.296875;enable-background:new" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath31">
+      <path
+         d="m 364.83047,70.375 h -28.23281 v 11.709375 h 16.35468 c -0.67968,3.825 -2.78906,7.082813 -6.00937,9.271875 -2.71875,1.842187 -6.22969,2.925 -10.34063,2.925 -7.875,0 -14.55937,-5.292188 -16.97343,-12.440625 -0.62344,-1.842188 -0.96563,-3.810938 -0.96563,-5.840625 0,-2.029687 0.34219,-3.998437 0.96563,-5.840625 0.62343,-1.842187 0.005,0 0.005,0 2.40938,-7.148438 9.09375,-12.440625 16.96875,-12.440625 4.45782,0 8.45625,1.5375 11.61094,4.5375 V 62.275 l 8.46094,-8.45625 C 351.47109,48.971875 344.68828,46 336.59766,46 c -11.72344,0 -21.86719,6.726562 -26.80313,16.528125 -2.03906,4.054688 -3.19687,8.625 -3.19687,13.471875 0,4.846875 1.15781,9.417188 3.19687,13.471875 C 314.73047,99.273437 324.87422,106 336.59766,106 c 8.09062,0 14.91093,-2.65781 19.875,-7.2375 h 0.005 c 5.66719,-5.226563 8.925,-12.951563 8.925,-22.082813 0,-2.193749 -0.21093,-4.293749 -0.57187,-6.304687 z"
+         fill="none"
+         id="path31"
+         style="display:inline;stroke-width:0.46875;enable-background:new" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath32">
+      <path
+         d="m 213.19312,142.5 h -67.75875 v 28.1025 h 39.25126 c -1.63126,9.18 -6.69376,16.99875 -14.42251,22.2525 -6.525,4.42125 -14.95125,7.02 -24.8175,7.02 -18.89999,0 -34.94249,-12.70125 -40.73624,-29.8575 -1.49625,-4.42125 -2.3175,-9.14625 -2.3175,-14.0175 0,-4.87125 0.82125,-9.59625 2.31749,-14.0175 1.49625,-4.42125 0.0112,0 0.0112,0 5.78251,-17.15625 21.82501,-29.8575 40.725,-29.8575 10.69876,0 20.29501,3.69 27.86625,10.89 v 0.045 l 20.30626,-20.295 C 181.13062,91.1325 164.85187,84 145.43437,84 c -28.13624,0 -52.481245,16.14375 -64.327495,39.6675 -4.89375,9.73125 -7.6725,20.7 -7.6725,32.3325 0,11.6325 2.77875,22.60125 7.6725,32.3325 C 92.953125,211.85625 117.29813,228 145.43437,228 c 19.4175,0 35.78625,-6.37875 47.7,-17.37 h 0.0113 c 13.60126,-12.54375 21.42,-31.08375 21.42,-52.99875 0,-5.265 -0.50624,-10.305 -1.3725,-15.13125 z"
+         fill="none"
+         id="path32"
+         style="display:inline;stroke-width:1.125;enable-background:new" />
     </clipPath>
   </defs>
   <metadata
@@ -438,200 +505,81 @@
        inkscape:label="Symbols"
        style="display:inline">
       <g
-         id="g4764"
-         transform="matrix(0.09599977,0,0,-0.09599977,288.00005,267.99993)"
-         style="display:inline;enable-background:new">
-        <path
-           inkscape:connector-curvature="0"
-           id="path4770"
-           style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 372.4658,250 c 0,8.088 -0.745,15.988 -2.121,23.648 h -9.703 -37.852 -70.256 v -47.296 h 71.299 c -4.626,-16.372 -14.35486,-30.373 -27.36386,-40.04 6.34586,-23.43327 14.79638,-23.43774 36.78986,-29.27069 24.249,22.879 39.207,56.04169 39.207,92.95869"
-           sodipodi:nodetypes="cccccccccc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4774"
-           style="fill:#ea4335;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 254.0713,324.3242 c 17.925,0 34.071,-6.489 46.578,-17.294 l 34.048,34.534 c -21.261,20.737 -49.964,33.436 -82.163,33.436 -47.989,0 -90.7804,-28.187 -111.6074,-69.213 7.38253,-25.90598 17.32474,-25.64975 41.7994,-31.87061 10.686,29.38 39.085,50.40761 71.345,50.40761"
-           sodipodi:nodetypes="cccsccc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4778"
-           style="fill:#fbbc04;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 141.7104,192.70807 c 26.80574,3.97326 30.55156,8.79037 40.29993,32.05903 -2.454,7.417 -3.79993,15.323 -3.79993,23.543 0,8.988 1.606,17.607 4.516,25.61 l -41.798,31.867 c -8.526,-16.796 -13.394,-35.73 -13.394,-55.787 0,-20.659 5.166,-40.12303 14.176,-57.29203"
-           sodipodi:nodetypes="ccsccsc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4782"
-           style="fill:#34a853;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 182.0156,224.7676 -40.305,-32.064 c 21.103,-40.205 63.426,-67.704 110.824,-67.704 31.474,0 59.616,12.125 80.724,32.039 l -36.789,29.274 c -11.842,-8.799 -26.393,-14.015 -42.398,-14.015 -33.012,0 -61.974,22.012 -72.056,52.47" />
+         id="g22"
+         clip-path="url(#clipPath24)">
+        <use
+           x="0"
+           y="0"
+           xlink:href="#image1"
+           id="use21"
+           style="display:inline;enable-background:new"
+           transform="matrix(0.06944444,0,0,0.06944444,414,137.16667)" />
       </g>
       <g
-         style="display:inline;enable-background:new"
-         transform="matrix(0.23999942,0,0,-0.23999942,276.39203,136.67536)"
-         id="g4411">
-        <path
-           d="m 372.4658,250 c 0,8.088 -0.745,15.988 -2.121,23.648 h -9.703 -37.852 -70.256 v -47.296 h 71.299 c -4.626,-16.372 -14.35238,-30.373 -27.36138,-40.04 6.34384,-23.43423 14.7938,-23.43873 36.78738,-29.27262 24.249,22.879 39.207,56.04362 39.207,92.96062"
-           style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4417"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="cccccccccc" />
-        <path
-           d="m 254.0713,324.3242 c 17.925,0 34.071,-6.489 46.578,-17.294 l 34.048,34.534 c -21.261,20.737 -49.964,33.436 -82.163,33.436 -47.989,0 -90.77792,-28.187 -111.60492,-69.213 7.38258,-25.9052 17.32269,-25.64876 41.79692,-31.86837 10.686,29.38 39.085,50.40537 71.345,50.40537"
-           style="fill:#ea4335;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4421"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="cccsccc" />
-        <path
-           d="m 141.7104,192.70197 c 30.23709,6.20276 29.13379,5.4019 40.30658,32.06513 -2.454,7.417 -3.80658,15.323 -3.80658,23.543 0,8.988 1.606,17.607 4.516,25.61 l -41.798,31.867 c -8.526,-16.796 -13.394,-35.73 -13.394,-55.787 0,-20.659 5.166,-40.12913 14.176,-57.29813"
-           style="fill:#fbbc04;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4425"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="ccsccsc" />
-        <path
-           d="m 182.0156,224.7676 -40.305,-32.064 c 21.103,-40.205 63.426,-67.704 110.824,-67.704 31.474,0 59.616,12.125 80.724,32.039 l -36.789,29.274 c -11.842,-8.799 -26.393,-14.015 -42.398,-14.015 -33.012,0 -61.974,22.012 -72.056,52.47"
-           style="fill:#34a853;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4429"
-           inkscape:connector-curvature="0" />
+         id="g20"
+         clip-path="url(#clipPath25)">
+        <use
+           x="0"
+           y="0"
+           xlink:href="#image1"
+           id="use19"
+           style="display:inline;enable-background:new"
+           transform="matrix(0.09722222,0,0,0.09722222,414,96.833334)" />
       </g>
       <g
-         id="g4431"
-         transform="matrix(0.15199964,0,0,-0.15199964,282.02035,209.9999)"
-         style="display:inline;enable-background:new">
-        <path
-           inkscape:connector-curvature="0"
-           id="path4437"
-           style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 372.4658,250 c 0,8.088 -0.745,15.988 -2.121,23.648 h -9.703 -37.852 -70.256 v -47.296 h 71.299 c -4.626,-16.372 -14.35172,-30.373 -27.36072,-40.04 6.34493,-23.43273 14.79432,-23.43851 36.78672,-29.27281 24.249,22.879 39.207,56.04381 39.207,92.96081"
-           sodipodi:nodetypes="cccccccccc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4441"
-           style="fill:#ea4335;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 254.0713,324.3242 c 17.925,0 34.071,-6.489 46.578,-17.294 l 34.048,34.534 c -21.261,20.737 -49.964,33.436 -82.163,33.436 -47.989,0 -90.78164,-28.187 -111.60864,-69.213 7.3853,-25.90269 17.32785,-25.64676 41.80064,-31.86616 10.686,29.38 39.085,50.40316 71.345,50.40316"
-           sodipodi:nodetypes="cccsccc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4445"
-           style="fill:#fbbc04;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 141.7104,192.70375 c 26.80785,3.97318 30.55457,8.79444 40.30747,32.06335 -2.454,7.417 -3.80747,15.323 -3.80747,23.543 0,8.988 1.606,17.607 4.516,25.61 l -41.798,31.867 c -8.526,-16.796 -13.394,-35.73 -13.394,-55.787 0,-20.659 5.166,-40.12735 14.176,-57.29635"
-           sodipodi:nodetypes="ccsccsc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4449"
-           style="fill:#34a853;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 182.0156,224.7676 -40.305,-32.064 c 21.103,-40.205 63.426,-67.704 110.824,-67.704 31.474,0 59.616,12.125 80.724,32.039 l -36.789,29.274 c -11.842,-8.799 -26.393,-14.015 -42.398,-14.015 -33.012,0 -61.974,22.012 -72.056,52.47" />
+         id="g17"
+         clip-path="url(#clipPath26)">
+        <use
+           x="0"
+           y="0"
+           xlink:href="#image1"
+           id="use16"
+           style="display:inline;enable-background:new"
+           transform="matrix(0.13888889,0,0,0.13888889,412,46.333333)" />
       </g>
       <g
-         style="display:inline;enable-background:new"
-         transform="matrix(0.07999981,0,0,-0.07999981,412.00004,87.999945)"
-         id="g4451">
-        <path
-           d="m 372.4658,250 c 0,8.088 -0.745,15.988 -2.121,23.648 h -9.703 -37.852 -70.256 v -47.296 h 71.299 c -4.626,-16.372 -14.3486,-30.373 -27.3576,-40.04 6.34166,-23.43577 14.78936,-23.44039 36.7836,-29.27481 24.249,22.879 39.207,56.04581 39.207,92.96281"
-           style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4457"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="cccccccccc" />
-        <path
-           d="m 254.0713,324.3242 c 17.925,0 34.071,-6.489 46.578,-17.294 l 34.048,34.534 c -21.261,20.737 -49.964,33.436 -82.163,33.436 -47.989,0 -90.78247,-28.187 -111.60947,-69.213 7.38528,-25.90467 17.32617,-25.64609 41.80147,-31.86224 10.686,29.38 39.085,50.39924 71.345,50.39924"
-           style="fill:#ea4335;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4461"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="cccsccc" />
-        <path
-           d="m 141.7104,192.69977 c 26.8078,3.97565 30.55285,8.79653 40.30203,32.06733 -2.454,7.417 -3.80203,15.323 -3.80203,23.543 0,8.988 1.606,17.607 4.516,25.61 l -41.798,31.867 c -8.526,-16.796 -13.394,-35.73 -13.394,-55.787 0,-20.659 5.166,-40.13133 14.176,-57.30033"
-           style="fill:#fbbc04;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4465"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="ccsccsc" />
-        <path
-           d="m 182.0156,224.7676 -40.305,-32.064 c 21.103,-40.205 63.426,-67.704 110.824,-67.704 31.474,0 59.616,12.125 80.724,32.039 l -36.789,29.274 c -11.842,-8.799 -26.393,-14.015 -42.398,-14.015 -33.012,0 -61.974,22.012 -72.056,52.47"
-           style="fill:#34a853;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4469"
-           inkscape:connector-curvature="0" />
+         id="g14"
+         clip-path="url(#clipPath27)">
+        <use
+           x="0"
+           y="0"
+           xlink:href="#image1"
+           id="use10"
+           style="display:inline;enable-background:new"
+           transform="matrix(0.16666667,0,0,0.16666667,288,218)" />
       </g>
       <g
-         id="g4471"
-         transform="matrix(0.05599987,0,0,-0.05599987,414.00003,125.99996)"
-         style="display:inline;enable-background:new">
-        <path
-           inkscape:connector-curvature="0"
-           id="path4477"
-           style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 372.4658,250 c 0,8.088 -0.745,15.988 -2.121,23.648 h -9.703 -37.852 -70.256 v -47.296 h 71.299 c -4.626,-16.372 -14.35936,-30.373 -27.36836,-40.04 6.34437,-23.43724 14.79818,-23.44127 36.79436,-29.27664 24.249,22.879 39.207,56.04764 39.207,92.96464"
-           sodipodi:nodetypes="cccccccccc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4481"
-           style="fill:#ea4335;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 254.0713,324.3242 c 17.925,0 34.071,-6.489 46.578,-17.294 l 34.048,34.534 c -21.261,20.737 -49.964,33.436 -82.163,33.436 -47.989,0 -90.77894,-28.187 -111.60594,-69.213 7.38275,-25.90153 17.32634,-25.64212 41.79794,-31.85871 10.686,29.38 39.085,50.39571 71.345,50.39571"
-           sodipodi:nodetypes="cccsccc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4485"
-           style="fill:#fbbc04;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 141.7104,192.69616 c 26.81019,3.97459 30.55447,8.79934 40.30734,32.07094 -2.454,7.417 -3.80734,15.323 -3.80734,23.543 0,8.988 1.606,17.607 4.516,25.61 l -41.798,31.867 c -8.526,-16.796 -13.394,-35.73 -13.394,-55.787 0,-20.659 5.166,-40.13494 14.176,-57.30394"
-           sodipodi:nodetypes="ccsccsc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4489"
-           style="fill:#34a853;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 182.0156,224.7676 -40.305,-32.064 c 21.103,-40.205 63.426,-67.704 110.824,-67.704 31.474,0 59.616,12.125 80.724,32.039 l -36.789,29.274 c -11.842,-8.799 -26.393,-14.015 -42.398,-14.015 -33.012,0 -61.974,22.012 -72.056,52.47" />
+         id="g8"
+         clip-path="url(#clipPath30)">
+        <use
+           x="0"
+           y="0"
+           xlink:href="#image1"
+           id="use7"
+           style="display:inline;enable-background:new"
+           transform="matrix(0.26388889,0,0,0.26388889,282.00001,130.83333)" />
       </g>
       <g
-         style="display:inline;enable-background:new"
-         transform="matrix(0.0399999,0,0,-0.0399999,414.04058,157.99997)"
-         id="g4491">
-        <path
-           d="m 372.4658,250 c 0,8.088 -0.745,15.988 -2.121,23.648 h -9.703 -37.852 -70.256 v -47.296 h 71.299 c -4.626,-16.372 -14.36256,-30.373 -27.37156,-40.04 6.34905,-23.4334 14.80193,-23.43417 36.79756,-29.26236 24.249,22.879 39.207,56.03336 39.207,92.95036"
-           style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4497"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="cccccccccc" />
-        <path
-           d="m 254.0713,324.3242 c 17.925,0 34.071,-6.489 46.578,-17.294 l 34.048,34.534 c -21.261,20.737 -49.964,33.436 -82.163,33.436 -47.989,0 -90.77145,-28.187 -111.59845,-69.213 7.38438,-25.90035 17.3196,-25.64507 41.79045,-31.86227 10.686,29.38 39.085,50.39927 71.345,50.39927"
-           style="fill:#ea4335;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4501"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="cccsccc" />
-        <path
-           d="m 141.7104,192.69973 c 26.81233,3.97164 30.55208,8.79217 40.30056,32.06737 -2.454,7.417 -3.80056,15.323 -3.80056,23.543 0,8.988 1.606,17.607 4.516,25.61 l -41.798,31.867 c -8.526,-16.796 -13.394,-35.73 -13.394,-55.787 0,-20.659 5.166,-40.13137 14.176,-57.30037"
-           style="fill:#fbbc04;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4505"
-           inkscape:connector-curvature="0"
-           sodipodi:nodetypes="ccsccsc" />
-        <path
-           d="m 182.0156,224.7676 -40.305,-32.064 c 21.103,-40.205 63.426,-67.704 110.824,-67.704 31.474,0 59.616,12.125 80.724,32.039 l -36.789,29.274 c -11.842,-8.799 -26.393,-14.015 -42.398,-14.015 -33.012,0 -61.974,22.012 -72.056,52.47"
-           style="fill:#34a853;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           id="path4509"
-           inkscape:connector-curvature="0" />
+         id="g5"
+         clip-path="url(#clipPath31)">
+        <use
+           x="0"
+           y="0"
+           xlink:href="#image1"
+           id="use4"
+           style="display:inline;enable-background:new"
+           transform="matrix(0.41666667,0,0,0.41666667,276,11)" />
       </g>
       <g
-         id="g4511"
-         transform="matrix(0.57599862,0,0,-0.57599862,0.5729711,299.69435)"
-         style="display:inline;enable-background:new">
-        <path
-           inkscape:connector-curvature="0"
-           id="path4517"
-           style="fill:#4285f4;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 372.4658,250 c 0,8.088 -0.745,15.988 -2.121,23.648 h -9.703 -37.852 -70.256 v -47.296 h 71.299 c -4.626,-16.372 -14.35429,-30.373 -27.36329,-40.04 v 0 0 c 11.09894,-28.50802 7.25975,-21.44037 36.78929,-29.27282 24.249,22.879 39.207,56.04382 39.207,92.96082"
-           sodipodi:nodetypes="cccccccccccc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4521"
-           style="fill:#ea4335;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 254.0713,324.3242 c 17.925,0 34.071,-6.489 46.578,-17.294 l 34.048,34.534 c -21.261,20.737 -49.964,33.436 -82.163,33.436 -47.989,0 -90.77983,-28.187 -111.60683,-69.213 12.66944,-31.35444 8.92543,-23.51313 41.79883,-31.86753 10.686,29.38 39.085,50.40453 71.345,50.40453"
-           sodipodi:nodetypes="cccsccc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4525"
-           style="fill:#fbbc04;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 141.7104,192.70246 c 34.64971,9.05217 27.54896,1.08594 40.30571,32.06464 -2.454,7.417 -3.80571,15.323 -3.80571,23.543 0,8.988 1.606,17.607 4.516,25.61 l -41.798,31.867 c -8.526,-16.796 -13.394,-35.73 -13.394,-55.787 0,-20.659 5.166,-40.12864 14.176,-57.29764"
-           sodipodi:nodetypes="ccsccsc" />
-        <path
-           inkscape:connector-curvature="0"
-           id="path4529"
-           style="fill:#34a853;fill-opacity:1;fill-rule:nonzero;stroke:none"
-           d="m 182.0156,224.7676 -40.305,-32.064 c 21.103,-40.205 63.426,-67.704 110.824,-67.704 31.474,0 59.616,12.125 80.724,32.039 l -36.789,29.274 c -11.842,-8.799 -26.393,-14.015 -42.398,-14.015 -33.012,0 -61.974,22.012 -72.056,52.47" />
+         id="g3"
+         clip-path="url(#clipPath32)">
+        <image
+           width="144"
+           height="144"
+           xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAIAAABMXPacAAAlVUlEQVR4AbTUAYoVQRCD4e+f3Zt4Ss8uTgQe+GgGFGQNTSjSRQHpdLXv39wdZ79rr/rN+Hkd+riD+zL2EnnxWweLs8acyL+jv9e1p97FBgH0W/fsJ+HZHJsTlA04L/t0zQk3cYGBAXOnubi9mHzMTSMGQNwxIaNZLwYgMMB/cz8h9nA5GoceroGeA7NDvwCayYkgGAZQ4/0AOs+NbHDzOXdwj1xzc2HulAZipLmJMhpIM2CABQHM17tfhJOR80oIXEJsxHPy0JUTc6A49YDgeICbiPicH9c76dfciV41co23rhigl55hYgmzRwwbYH1p9s/gCweHC2pi5zIxATQCCuD6o7HOCcowUJjw6WNynItxzRC3t8veKyiWaKIRE3diNGU0ToufkW/W17mfPHwPCkQ6G9B19Dwc1oUnxhmnAGADIRrHDzjQ/Mw145V9ALgHHy+dKNEg7t61zoCPNGL/snz6Q2cH93Q2Ap1Kz80zSNlNWLjyF6xf7JoHjuM4FERZojfvnmtzzjkeRNfeYP3pbuIBNZwyOMG9mRCIrwIty/Uz6VxKYJGaLCblgCLsWIQx/zCf8E+JuE/KJX6ykuEmz61Antr8NcWcBWjRH6EwbQexd6y+FuUaLDMs+R6PPEQpB5Bs2+loZ9j3aztageNPAx9xn5eouxlPqqFYmyWLumUvuh4EBq0NH+rzGuqfO2GzCsd1E0aM/ilA+YoedBdyQJEGzmr3PTz41FN8+N8w+v7Ga7AglMHtZPu92gbezHg3q3Pc1Dr4ZICYWir+WLwYmqwuG7uBICH0c2vytGx5aWvSuBQcRbiSjN8hbH1/81XKqpRNGESqSQEFroEb+3xHNUNlxZUpeHqthaEDraJ/SLyaQj8gQsrYeVjmk8MgdsF/6LZEEr67IegLxhnUQsieRY9BfdGaUcJO/YHoAl1/FblNYKUVSnWtS5Ih2Wl8TcrAevIYWLkpIDtOvXff33mlKdWCZYz7KKEhOjfwUY/6evNx5BIzGoqleh5KtwiKtm+gYhRiVqhW07usX9IuR6BCW7EABRD9WWwK6M4+uGA/4G5chCBnP3Oqmb6wSjPEFAL9XPLnBSy7zH7oUbW6khrACxBlqO/vvewr3Nkn9i1XH3n9bPusd/ow/2T4CGFocatMd/SGnIRZVsb+2urDCGqg/yRXW544tVOxdWPd0OgDjlSbPzdSBbokddOdAR5WOx2mCSr+uUerGPGBwJ39GOi93QdGdlWxLFZQyKx/wlHJegphmrf2//iL+4APX8Q+rH7fClP1LVJKHXGBs9HvlkffcFgSFrjtQoOyoPK+4nq7fx18VNyCq+TLWnk+R+YVrrJT67NKre8fv2jswKas2tFg+WiyvQ4Z3hQqQljmOTL2rWoaA+LYtHDSYkTOv4cHZgXUXPILxMJUVADjWgrw97lVgNnswcqHPeCUOuSB84qOW5aWEaq2hfIg7MrJhMD1UgHBG8qVcTkPg1xLAblnRPejD/j0BWz2sLflw9i+KQA2sX07bsDGB+k+K/UTTncpewBfsPZo6ZIyLLAE3mMG5vY6CigaDbf9Iff9sxcm9k0H2L5rroTtw517Rq+ZmsO6MxjJ/UE5CxWoz8Ki7aqQG0IfcM8eIKTZGk631PdB09ATwlGjggTkjY+jnW7XU4EeQ2gH5welkcOZOeFBwQicD9e8qYD6iz8T6Kl/eDmUB059b2M62pwSe9+/PjkvCOxx+tXA5e7JvFXeoFeukEFsc8IWpEfl28uVDy1VbowtA99XDtDcx/sb4gr/2j6gnoCmWGjKb+oK5h/H8IBJXb3YsueiN7bzAOaRJwYOyPrpSNl6Y8n6AObNYpF/xcYt5a8JufKpsPHgyIYAeH0PEGrLpVrRhfT9m+f4DFk0bE1aLVQzy2NAHHMnIpXm7sx3hGQ10lhc9nAZHRUjm+JvixHJP1vpWFhXVkCugsp6QA7lJSKSHdyWs2/7PEc1ccTcq53Jxmf7E10/t/PWqsAZnSxdZf+wk53+8zJ3dCMUWl+nzYo8LGLVhnT9GIhBIAiQBX3/vrOXWd4kxz6ABo3I4zZS5hM8xXHfgXCcChW34PmENR5VnvnzFnQhx14MhDWPHYLqaT0g/eORIoc8fKOAW8JCzVN6lH1wcX7gndTDkYfZzxVAwIfzEI5cMU7u8gAHmkKp4wigV+LXzwGZd4SSsz9ywA+9bXFDXoH9oYCT7STzlpzqKCig206DV5+buas3aBu34EQd48iJ0xz3owJmUNEnePLTK0CzGsgBzntj7vsvWz7Y6e0SznAiGmzm/0CgDAQQDy9gzjsCiFNvTp22mGS3MQTJER5yWQG/6bmz+khfv+s5Xjqbf+yHpuDzgJ3zQJIcybHo+3AyImVVi9Ez99tb7PlWHmG1bN1VqSJId/xlVCSNRouJ7cmWNeIbDAW6Z6WA4wOg0xlIRh1/wTfdDDeVUQUUzn1sACC1AcuwatHcu/ESdHOUnDR/CawRYKjG64YpIAHPgwmBTGeaGViC9zAStDzooaCkcLAdWA4wzPnQDprsdxLCYZ4vQVhL2gH/YQwwAgreZD179GIZ4KlcMOPr7hYsuG5Pc0/XTk6CqqrzatNtyUVGaNbzZYcgRM4uRpiTXAEhDGmKwHNaMEWkSUiv9/IaKSTaQdNBM03Lqx3lOBhgSAQKRkgQmWErGj8EmmJXNqCLHM71rykdgh2DHsvFQ7lMtM1hF5tJWELAgWWLd2Lftkdegm7p+XJmgGcJgHnWWGiewiAKZKK5X3r2JpQkeXY9B4MWkKvXbjZJEzY2wmHSVqiRGVako0ZpLulJzwZx0BQjHzlBnDvzbDglATD5fZvjZe4nVwbeuIFYr9CoDviif13nLF1Varl8LJebHHuPxWkJaOtAnUizMIClVvm0DQWj7tn1QAGvb8QSJArzoMml0Vw/npyzEEknmkiQSFGD9wy7st2Vizfc/nL4ssGTusWHqJBN8Xjw9UUqgE82H6eUxE17FHy6+TAVH453IsMOctHOwLwE8t9u58Z8iW4MDVLLeM5GFU0g8ijz1BC0QNBEijZP7QotnkkgP9s12BcyAFowFrfODtphMLPU0o/uq3sq9WB0d92tmid5iqv7uG50lbJiwFr73Dl1uG67KY9PUpyFnFy5fDEI3nS3u9hY8V/bXwzRs4IBfavXRrz+lSwxF2GtAt9CYDPn5+X9uoTCQea8P68BdKZL2hz4Bw1N9EKwMTVomlObD7YatYBsQxJidBJUY4Cx60yM7gc2mCE2NfqRDvNdMKqbcvoY3aDNz4cv/3f78bQkge/KNdC7TVP/cvlbZqTik81HRpYSHY2Pxjdvu5suW+dJaufF4CXoKEvVxbMwr0r6aCx2+NkQa5n3i3IuvMnz11fRlhYHGYLtSCvYkEKOIO0NpMdyCPk9m0k3yp7t3tuvug+doultuf06XlcOK5FEUs48IAPwCTk+Hr4uZHHe1kfEQ/e7X+8/G9UHFg776/728/4DYEpBn24+GqN/Pd4B05oBYD03Ra+CvOuu1o9/FohTSCfzHe83hm6zZ7vj8siAXVzs2PId8MXmg7AL+WX/wTFxe327VJxvupt9bL7qXwPAV/2raSUAIwPStCTT8sieSLBmwMHmJZD/8eIk/AVep/6jCKDN9nG2zjcN9Zj6IeeRFHmsDUKmin2hBUANdpNdQAddu+Yus59EY9n7ct9tnnz1xGWt/RNXj1x91n38oOt7bp50+cjlnu3AplGSOD0qen5jAGCTtXfts/5i+JI58384vgn7i82HzPjnq99VldW3s2ebqYQcGXMkwfqnWma98zVfLoNgtLShPj3hvT46KK16U0OCjI6GwDTomMuDZgN6qIBooktqYOiCrlI7MBWKSVwY1NMSAMbukP2f2D5ywfeHIfqBnsKUbXiGfrf7JLDwv13+5uJdv8+MRIDR15tbQIA9RrfcE2L8bIiXoeMInd4PalbrKh2QYINYXkQ1xbPfWRnhZ+9LyEtXSqXOne8m7XJcMjL3h7TTP7EZOFSCnbZPXH7a/exOt2+5nXjwwPVOh1zUKJOcy7rnxju3IwO6SR+kdVn//fLXTaUpkpiq8Vf9red6+8F4ZwmYxgHwq/ow2ZrTwpSyAAEYr58frUZmQng28MKAla9ZKLSiiCF5RkBbbJIfAtNi7PQ9M6CqVHVPgc+u0Wr0TX/L7Lgj3nbXYpVkTvBiBgh8ujWy9Eha9JyFjKCJYswMg5Y+1TACorMrDGATaQnZIgNLYVpqKKoZVO3YVOKBi/tue6/Lt1y/0c0bbt/o9Rte3+vmjpsdl0+6aJR6jgHnceh/WI5jTJs8H9Q7o6Mg7srVGQZ5XVIM6HRqyUiwRL0XHtgrBpzfjxJehtc1YNZavI9m1xs00yKh2E0YCoRdRZqKCzSy4Dh6X6Nip62yvYnXk+aHwVw2WW+0/TTo0EnexzMn+P3h70UQLIbJ2e+aBwNXAAwbXO2Egnuy0SZdyf7Z+5NG+Vi2UB/K1SP9wyTqH9k8HhLR9lCQNemLydhxYEBTxw8Ne00Fn6MFc4le9z+WAYTny3kWB3/B9wrzMnS2V//Rs404hZBZsM5eJGi+DLA8bz8jLGVEUg5Cly6VvrmvPuhR29Hbg87Njqs9V4cawMUD7wJf02A30DXHE5dGIxtDEry/0NwsygK8+rQM62h1p65fY51/AJ19jrR+OUk2GIAet0gHje+Ie1131HuuC21gI2x+cqxjEluSn13P4jYsYwkbeU7w8wIYOBf75z+pRLP2+rIs3qfgGmllkR0jfZ3Em+p+ZDt4M3o75Hbk4qC1HXSxZ5LLR24euX7g9p6byeOPXD2xLdSBTaE1OpGmvJ/PNuc1OHGfwCtvdWdj/0xtRme+ICGOWgY8z+afVa6f8wtYOqnkAnv9zlOHfepd9I3LoJNZw8r7y1Qg7Kax61vrRvWjNvflFY1Bl3tdDLp48nV1v/N1U/fg20Z5y4dv+QB44rDzc8ftE1c7LgY2SYxsQD9RDRBnMSf9378ynk/XLujAf/CPEz7/0yWET7e1EcWNjo6WUaOr0R/2NfMCaaervS4/4deXsfvf/O2VHj/1by7f6S37B66Fd1zu13fC06XIpBM2ep86HJ0vS/Lq8aRXC7Dyq04MAzpN+iu7YM/2YoBsBfJIn7XUKOO7BdjH1ipPunri6ikuv/LHO11/zUeDL77mw5HNW17vuSjkE5c7Lu653bOdRqapICsdGMR7Bn/ToVWtHdfx46JFN8Zm0BaY/P4YV4+65jweudpzSEH8iaLD689xQzgh0As+x82nhNASoEk41OjG0g+52ef2sVzft1dV/bstnetP9Jsn3UwrMfhi4BDjlc1I3+gLdWA7HBhwI0jiKJUOZPTHfARMQBjAGE67Fp9PgFpNnHt3yCIlhau6KLnK49ruNHn/PAPgkesdBwYMbEcOS1LpGmWygST+JBgwh6+MsdBp7J+vDPJsr2NfaP624aYJOfpidLfP7VO7eoibQ7+vi0MN0PUX8cuHvH3UzbEjau6ruuq+0VWGSj/J4E1RNrqkAKA/jRY25ksbn4v3l3wIMyCEpW/cKZ/cvZsYwDXncWTA3hfAzIDyJ1YDlu3P8wdVxQnMethaiggAnnmQDsTo3tIuL4/P1p/i8kE3d3p1F6/v9Pperx706kiLRml0x2BPlyRSkRQjr97z508AAQbDos5DZwmyzvsIP9tqhCIPCSTGJ1/1ZfheKGyJPwWc66ZXY+vZ1SbHGkvsL3bgEZUY9950ZXjKqxbRotTo3kl/6ErLZvRmmESbUdvlJCidHYnsMGH4aTof6YdmwE903w5/Qeez63vSz2PAZoX17p6fr204ikxzGA/ZW5lKqxGVMk6ibpD3MQn7ol0k0TCdXXBnt3SEy6QhcNgSsmPh6UtW2PiHjx+9kAEnMKf/eJYZ88jsa55tO3GyTI8O1HbuSwx8X5Cl5IUw5v1D+eu/ktYvsK2aynUl8HofiNX2j56NlVhyJcAjZXDZuxsoOx/sQRrRKFe5Rc0YKXvKLt6JYq+yjzIoJqlSQyklMga0yMu9/34xwHDmoZgxs9iwnrbNLLzPMH7JnqbB/FjoTpP+2vZ8Iex5/mguuf4Iz+uV9nKsHVWrkfvsqvYtHjOCLgSFKNn3apty39p15lXktuS2elOzb9603I71ptZbQThqfeXskh7J/nax71m/LwjWv+WaBAavJ8B4CX0WMYbEzW4wCztj8tFFGlhDGqK7V+w5j9BYyoNUI3aTKEapSgcNBr/A++9tDQBAq4O4EmCWEdbLsk73ZnZ9QoKZtQGPYHIQIwxmlAeyRh1hpLTY0b+l3NHdRfem9G+fdXmYBKUdigHS7m1BgEw5GhA/mPf149QA8xNBMUS5i9hxHhFD6e5DI6DYxzsGfLe8758476/RgU5vfm2jZXvTTjOTQOu21DScIDQHvg1pEhoyHlHDe8egoalrGh17xaP0qtC6eLzgM7xVbjv3Q2763I65re16bNfD+LH5mbQn9qq1GjsyN+QSbi/3vnlv0J1uQBiDZAOeL73UgFUKasuJLB+N2ftH8c6IfHBAbWSqWoMF7qUhyn3klknOIDSUcme/WpM8I4bWOpQ4Xub9F8AgfmB0BnFKRbNcCvx7m/3EObtbkk3iCkBCWgNOqG5S7slGpMYUhNGD2pV0VcrDhrR73Jfsi/sxL0pejPUm2i36ebpQbBIz2XaX0fsH8b5BPwEDlq2GWZ3fn1haz1yVXMk+2hULJRhXCFZIVYfthjvFEDjc4f7/74Ja9t9f3vdJq/1TouPE9QDYs21sY1ayuP5Zjk53NQ2EGxpxMwkj8WhVXKmDWiVSSgeEohSXjkj3uJM7slNeKi/QDg220+qyZPYZ29BlahC2i8DWy70P+P3JQt1s2AjAy+3WutOX53rQ8OJ6c7QbDlTxwUaBR9Mg4MluTCK+J9gRMdS6ldIu573/nmeh+T7A5ojF9YvIp7HvUwZgqM8rQZphvhEbUYUGFY94gBHXSZRNbkw6k2cx6cgEo3RJd/b/sXcdSs7zOAygvOXKW159+6ubxJZIXExJTpmvXv8LB6OBsJkGNjtf2bfQa1zPeO+4KtKL9Ho9AQPK97nP7/vtEAR/pO8BGT/HIlHzEnPI3J4y52o1sBe43c2fenveh5E++Qo0wZMTaMBJaGBynsAGCmjiBVZlAfoAXAgwgBrvAY3mYIR55DemwbqfWrM/Qoo5Qj8Z+vxvGuSUmBceYtAJpk7KMEPU+KTynCHoC6/NglLnZx9Dn3DsgyboNl4UyQsooEoOdsXzNKlb78qZk2hg7oCdVIDAKS1ugHLJuugg8RxrvNNWxCv+WxF0gMoznRZJgI8bnkQyAjpSQgp5pz6R8qETn44lAD0CgqC0lUcCjn3r0DR9kpmJpsP3JBqkga2f6jwx3Q+wyiqswSpKgrC16XVjVPPNarVLLecaH1exwRrhtnnZpOUKANIn/1H8VMSHK3govOPzKpDDNUl37vGu0URx6BJ3QgmPMdNzvMk+B8EFX4uAjnZzoODn+FKIGuQhb8DXO0DwyWP2XdPtEbNC+WEeY2cbJS8HDJzlr8tR6UIhmnACK2jY9Q9ZgxlQYR8qDYVAVTlpaVoIXvS6wipULURv1prVdflrJa6Kl0srl4h3j1/cdQCBgc4FDEW8I3YolB06YSnedI6rlXiZPUU3p0bTFBWB0/SASN73k+56hoRAPIeYCdDDVzrqRCAx3UfMHeCCuJN1TptjcxaqgWn9FfRJivABNrHvgxNy2shInLQMjuSZmDXeCgIZFcJMAOId3x9ePizemLvEl/OVWOflYjt/Sb5ZLKbkVpMvyZupBJmfGdYLxmNYAUFRIPKmaTnFYwABST/7uLq0af04dSP3OzbmtQqOiZ0reVq/8/Q6lUwA8nrAqvYziTVZPTgSYjBWlCZWojHEqGzNtsvL36pFK5v7qb38PTvgTSrCAlEwyABClpwYijWtOBTbukiZW5u1b86GsjE/k9u4UgYxGKATpCh200UYwUalDpEAkuBhfwDz3m/6lP+wB1H4f4uWHVCt4gceesQRi8+Zo06ANhYvAszCH9ggF0iO2p/9cQGaYNzPhh3nQXiFTVJlp1uxl9wBpak02IderqSipM5NLxdYyw7g6IB6tr8R5oRTq/05X49fQkUqQIEsiUmGJNCCG58fSM6pDyIj9nMnKkQnhuSLvx0rIeiEUTuWWASKkQoNZecyUyEEcbaB0kyjPv22vPhhfZ5N40HTMEg87FuYNOZ+Yp2mU0/WJ8RMDD8eRk25ktTtQ0tDOdxvsk2vC0ZUguYVrWFrMJZLI9zi298P2vJ3i1+Yl9wBJ/M3qvNz8r4P1n0fPHBLvpV4cavDetkOqCNo6TgBAebUzhkSAYJj+AipI28zqMenoDhqX4g705/dT2RiRg4uqbdEldJ0DOggrLgf9+W2A5KPHyVpKI24yDxJg4yRU6g2gro0yuXb659DS6IIBaMPJpFh6DtcG5a/D24bdOqcrECSXW/Qys4ZtJp2lyiiHdaDFDUS0GwsgwSIPGRizAJnpPsjETP4+F5mh7O5XdWAJ1yECtTD6A7pLFVg28Eq/IeiMurcAa1cfDn58oH/pwjGwUUXFQxBucwF4nnsp/Y8girual9Z6Zxfah7o+pz7/ljpBNvEWbdnHhItrxU8qVd6qTCCO0/l1AcRiqsAdJQzXlzWCEc4m0sOd7XA5iqB0mtfsrh1QJ5a7hsi+dIJkpT2a6gwPyO2FBdqMX+XgongChXuetknFYw0ZnWbSm8OxAslUIS51RJLmPJHATAsHmp/EoJIylsC5tbtvseB6X5M6zsIrHO2eCcJzvU7Vy47YSppfZmziK0nQHbC4nMoNVnXz1occOI/EbLd3KBjJEbUHul4OFem9QgQO3K8S6yWvgeGbkyPZYQM5tbScei2GwDcuU9A/EQH1PmVZ4dPMn1/Rsyqn6APhR0VfH72T2dTT3KMe5QkiUl8149XPMZ+IihHBD0LJSK7VCqC9T64a4I6F8Cn4WVB9G4QFNN9BYOxUEXdYoMkCiL6DrhZjz1a7omdi8EuGqQwh3j4Ps5xz3jsAMP/XQg/pSh//O1zja9CBYRP6wE8vehewA2mUf42y9/Osg0l9dJgrtLJqpeausM2jMdQgVfuKJFjXbCANS0B8+QABZMMKIAhPwZwwkhiZ4bBCBwAqAEQHCIZKeapkmrqx08ByJAXps6dhyjCnn+rEMFP/aNdWYCgDOyiRB1fVpXf3yWgpcudKM9Ebl0NnjqHLp7BTAYjzyabezhNh6Vubbp/0YvDPC3e9BIoVx4oDcvOVSLtrpkMwZRXzQRg58QuFk5/OT0lDdNa4HBS/2jvyrbk1o0YQbU/Kctb9uQl+/6Sdfz/z+OeEZEjEKyD2+zse3JtWi6BtHwGVURVk2qpCm8ZXW46ZQd1PCDbbhD7mK4N9RAu06DhhmIeLToGhq5mlHMYKgra8TEcYPZl06DZt71E2bEfK/sDU/r7Yh92gJQ92D+mA/RcaLFP+2Bo/JvAGewPDmgydvZ9rOYZQIDIfe5iENzfKwCWA4C1LTNjNCr4UeR3dvNd0Cx+Wi8HjD6evem/POXFONc8nz6bhHuyP7tEPVbKfXUGdsoFm9n3JOjTAdpZ6xp/E/W4jrHPdzbbf+7L76D56y4o+CfH8q+rovzDKcZUuZ5yJIgTjWvNuZs+NuLIe/KvPpWlAwPUXMS7ZGet7vN4ngN++7Lq+mqimLiOhYtT4a3YF9G0BFEJ4NXFjNl/pyXo9arrHfsyDsq+sxQJb1IkRz27JsRN4X9Yglix72bb+tN0FFhaYqRmCkVfdRmXQ7uQUaJkQ3jDaeoTV4cvI+rV2a379WslJ9mVFXzj1fHrj+1TsWz2LUHGZ+yzJKhiv/ItjLuid9Pm8MXjp3Yr9qvpxQB+/vxUpGEhEvuyp+KbfRvBPtINmSmT/YaQiRpvfSlUaiyWcdlMro0H4ouYW0Ok1537wFDXGu8TTFHiuoYF7pcfF++1i6t2F1J7uTa8JuFke27FvmzX9aeMuxnP8BfjBkU6F/UqlhTypfjII7bYDyLQ0grqbRRoLI+5hm8HmvFMGMW+iEadi9ntvTEZ/o0gXYNF19/xvKDP934HW0v153zlC/+6XfPbW6z/DMd+rfmo0YYUCd2bXK1mwCudbKvyOYW8tkM4dIpZEc3a/8IJFUi3JTg4ZbvQ1FHN9X5EWzRif7pms0EWgGaKKAVg15DVMDR8FR8YkKH533bxUZY+MEArO8/2LmMOcRYJV5HsfdymaPZ1QSpdHz//GPePiOVp09RjsY/LJhiLbhfLxJQaTuqnBEn3hxCyp/7c2wdpTuc17ANbp6W/8i0Y0m/2WSz0aVDVYdSg0TILL1BI5d0OX6ojKa6rEaFI1+CoUMeSvl6Ol/o7dxhHsT8WjqyGhV/28dMXMW6Wl63gKfZfzf51mg74RCVbtRHq/6lEX0TbTvYv5KZi/3DlY9vUqxX7YL35tohLkoO7h9LcI8Ir9qLdEIUTBbqXceX+wH7cPFHqv1c7JVO2ywUzFRd2/PilmeUQnPzEa/Y9GyC8l/Kc8YFLw1TzTNI1oBxg9p1sjypsTuWhSbqdUcpTge9W2TjLwaLeIB7qISQHMY0wwSDaBj0+50SyX+++A1VOgQLNtfwXlSiL/PJKFEft+EF9DnABqiZ2lvI0xb4bQ/dFvRtVGr1G7J/mWp9vafarxBTFVqGh2eA5IS6esL+Jhg23jPE0okaqgE+H1RD2yemj6FOOKeUpPGv/xafs/sDycgxqukRI8Pjei9hnrgghPgfA7K9GsV/UewZQ9b4Yd+xPQyzfXePPVg7wWhtlj1pbDvZpIsruQWsZxabPwx8h/lGfFoDk2pFrLyU+2Ud5ywZqhb95EjgHEKN4D9dgeYVZEB/feTH7sQrvWqioj6b1zsuIGUDf1mmXpKE6x6Rb/WUoIZtu42afZn9vfXvhq4ygOAiOI5CWh28LeQb3luPjP62VNeaYfKWJAZ8SNIbs/bfvB3z+/oB35l4YTt/1j+ZTt6HN95PANifuKwe42Ce8pCwtYvPpkKE5cQzt/Q41qg1fpOcDQpqOo0LPIMrg9jjlsOueTFJgfddWCOvrP+DQINc/QaPLHB3ptopJtgE0dzH/1Vi5hCQ9JUByaN70C9Me2hx+fPslHYC72JfWm/diOfB++tjvdI3PyTKr5rkNl5Xd0k+v+y+5h45Oy7UEXVsnbTkmad0WZBLcx9SkT5HYlAex6BYlVvYGmFlepg8+Evkf+ywGVp8PtzPY1/4w5ikMBvuykfmAvaKbM13LfjOtGC7ncXLWPAdppKl3ENNzyfvOPh1p+NPPZw6O6GEenicV+PX9Whmmjv5jhk7BXK2u/t74waURq4ujnxioucU54UC2c6KN3a5Q3+jj+IZmgNi8jpoNOQNwN30i3YRm7KvxYFWcjv2qdlCxL6TyrY3Ttu+lfcp+8WGzjKLkuW0zDWSFAxgxNZ4W/ssDou2PSK3fxpH9tmpxBE+6blYeinfZMgDXQhjEadBl1HmN76eRmAGtO/btDOOKfVFPn3oG0MkjWrGfom/9tmEc2LNfmv4xSSzABiXKg3P9B9cRDayv4dZonDL742s2+9kYr4qie4nzopmPCWCNZ6OkHzIvXGtBX31pd2IsuS838GK/n5xI19GScq8AX+EvHhX7Cy/dpypRSnyEV63pzOHGaVianGn/aKRHLGUwukXP447BLt0L4bEF+9MEYIS1RGEIzCH7g4W5fRSRcbtzMm7lsRvUin07ZoGnQRms3mM4qD0tvKsVU0QUW/pzd4VubY75c08XwNYT4x9/7LJLywZnPIKg5gFGI+D3XuYOZc8EsGg8rd85A4R7x4Jckwk1Xa6GWW51zZI2+imP4b9oPwA76YmY7b/rXUgDplVsks6JOScmbpeMqoJpfHCtU9NjUCveGjMalsCiNzoHOPYj/FUOFS7w3ev+FvEV47C+K/xlOOTPlYSv5i7Q9WiPwPdqMzU4wvjBpvl9xv76i0Ent8EMPXA/LoPE8OUr/OlJQ+8N0OFP0iIyuN7VFXhbW/De0Ne/9VoT4VccDQwsZ9xGCwnyPSZ2USrPm2ntTSPtA7FP4aQVxuzzZnEX+6be9RKS/crMjFCsHPC3PSHAfO1+yl71p0scgbUfQOtivkGW1pyh5txCdo9vq+FkbQthmH1e4x3+kqOqgpx7i30NMm722c+Fm32afdmaGcm+GQcZ6/s8knpGXZQ8PRhxmsvFf/41LTBKRE3kQRMESU7u6j7mpf6VQhS2Cn+DDg5KZoRncmrDLlzhb/Ztc2CgXnlH3Cw4Zr+cYQecZr/IhYm28ph9Lyc4xpP9LlynnhNPYr9+gJSgP8ny7oMEo+pEAxPMVMFclpA9rP6NT2YAO1eYy3ACyPAnCIV8hb8TAEU3MJaYGkQ7vvz7nsqjugVRv/fhZn6FH++sNf2D8fHq3Syrl70+cIUixaaKRkYtZGNj36c7uBm7Xad5B1EsRaTNo4F7kYom6nOlOnHZRHvYN55mwWsaVYx5Wh5f/P2RynOaa3CuKDi1ugnvZt+Vfu1wdbF/2AEs9jEW+y2yQpMj+Ug9krWdyh0nHewb9XnE7hgYLLubMBumGzUpDYLhBprudbrfC4THzQhbdVvKZ9nfDLNfSDjDmdPH03RbfMLesq7Zz3rfx/anlOc5DmB/GaDtkH7bOrB0HwxbaZNH3Fjhj8rcpx1BYPvSUY1nrfNLZ4au1oZwlL+VLf4A0FuCANRPDBoAAAAASUVORK5CYII="
+           id="image1"
+           x="73.434372"
+           y="84" />
       </g>
     </g>
     <g
